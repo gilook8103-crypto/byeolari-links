@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>별아리 | 별거 아닌 리뷰 — 쿠팡파트너스 추천템 모아보기</title>
+  <meta name="description" content="별아리 | 별거 아닌 리뷰의 쿠팡파트너스 추천템 모아보기. 번호(1번~10번)나 상품명·카테고리로 찾아 쿠팡에서 확인하고 쇼츠 영상도 바로 볼 수 있어요.">
+  <meta name="theme-color" content="#FAF3E7">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://gilook8103-crypto.github.io/byeolari-links/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="별아리 | 별거 아닌 리뷰">
+  <meta property="og:title" content="별아리 | 별거 아닌 리뷰 — 쿠팡파트너스 추천템 모아보기">
+  <meta property="og:description" content="쇼츠에서 본 상품 번호를 여기서 찾아 쿠팡에서 확인하세요. 번호·상품명·카테고리로 바로 검색.">
+  <meta property="og:url" content="https://gilook8103-crypto.github.io/byeolari-links/">
+  <meta property="og:image" content="https://gilook8103-crypto.github.io/byeolari-links/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="별아리 | 별거 아닌 리뷰 — 쿠팡파트너스 추천템 모아보기">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <p class="eyebrow"><span class="eyebrow-star" aria-hidden="true">✦</span> 쇼핑 숏츠 추천템</p>
+      <h1 class="site-title" tabindex="-1">별아리 <span class="title-bar" aria-hidden="true">|</span> 별거 아닌 리뷰</h1>
+      <p class="site-subtitle">쿠팡파트너스 추천템 모아보기</p>
+      <p class="disclosure">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <div class="search-sticky" id="search-sticky">
+      <form class="search" id="search-form" role="search" autocomplete="off">
+        <span class="search-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </span>
+        <label class="sr-only" for="search-input">번호, 상품명, 카테고리로 검색</label>
+        <input id="search-input" class="search-input" type="search" name="q" placeholder="번호·상품명·카테고리 검색 (예: 3, 핫팩)" enterkeyhint="search" autocapitalize="off" spellcheck="false" aria-describedby="search-help">
+        <button type="button" class="clear-btn" id="search-clear" aria-label="검색어 지우기" hidden>
+          <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5 5 15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </button>
+      </form>
+      <p class="sr-only" id="search-help">번호(예: 3 또는 3번), 상품명, 카테고리로 검색할 수 있습니다.</p>
+    </div>
+
+    <section class="controls" aria-label="카테고리와 정렬">
+      <div class="chips" id="category-chips" role="group" aria-label="카테고리 필터"></div>
+
+      <div class="list-meta">
+        <p class="result-count" id="result-count">불러오는 중…</p>
+        <div class="sort" role="group" aria-label="정렬 방식">
+          <button type="button" class="sort-btn" data-sort="desc" aria-pressed="true">
+            <span class="sort-main">최신순</span><span class="sort-sub">큰 번호부터</span>
+          </button>
+          <button type="button" class="sort-btn" data-sort="asc" aria-pressed="false">
+            <span class="sort-main">번호순</span><span class="sort-sub">1번부터</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog" aria-label="상품 목록">
+      <ol class="product-list" id="product-list" role="list"></ol>
+
+      <div class="state-box" id="empty-state" hidden>
+        <p class="state-emoji" aria-hidden="true">🔍</p>
+        <p class="state-title">조건에 맞는 상품이 없어요</p>
+        <p class="state-desc">번호(예: 3, 3번)나 상품명, 카테고리로 다시 검색해 보세요.</p>
+        <button type="button" class="btn btn-secondary state-btn" id="reset-filters">전체 상품 보기</button>
+      </div>
+
+      <div class="state-box" id="load-error" hidden>
+        <p class="state-emoji" aria-hidden="true">⚠️</p>
+        <p class="state-title">상품 목록을 불러오지 못했어요</p>
+        <p class="state-desc">잠시 후 아래 버튼을 눌러 다시 시도해 주세요.</p>
+        <button type="button" class="btn btn-primary state-btn" id="retry-load">다시 불러오기</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="footer-brand">별아리 <span aria-hidden="true">|</span> 별거 아닌 리뷰</p>
+      <p>이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+      <p>가격·재고·배송 정보는 쿠팡 상품 페이지에서 확인해 주세요.</p>
+      <p class="footer-note">쇼츠 설명란의 번호가 이 페이지의 상품 번호와 같아요.</p>
+    </div>
+  </footer>
+
+  <button type="button" class="to-top" id="to-top" aria-label="맨 위로 이동" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div class="sr-only" id="live-region" aria-live="polite" aria-atomic="true"></div>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

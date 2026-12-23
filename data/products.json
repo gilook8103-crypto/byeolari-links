@@ -1,0 +1,99 @@
+{
+  "site": {
+    "title": "별아리 | 별거 아닌 리뷰",
+    "subtitle": "쿠팡파트너스 추천템 모아보기",
+    "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+  },
+  "products": [
+    {
+      "id": 1,
+      "name": "Garrl 목 어깨 마사지기 베개",
+      "category": "건강",
+      "reason": "누워서 목과 어깨를 풀 수 있는 마사지 베개예요.",
+      "coupangUrl": "https://link.coupang.com/a/jzsk1oslBA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/fKmXgU37Jxc/hqdefault.jpg",
+      "youtubeUrl": "https://youtube.com/shorts/fKmXgU37Jxc"
+    },
+    {
+      "id": 2,
+      "name": "코멧 홈 대용량 프리미엄 와이어 리빙박스 66L 그레이 2개",
+      "category": "생활·수납",
+      "reason": "안 쓸 때 접어둘 수 있어 계절 옷 정리에 좋아요.",
+      "coupangUrl": "https://link.coupang.com/a/jztHsa9yDc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/aWGXPrbbnnk/hqdefault.jpg",
+      "youtubeUrl": "https://youtube.com/shorts/aWGXPrbbnnk"
+    },
+    {
+      "id": 3,
+      "name": "88그로스 화장실 무선 전동 욕실 청소기 BP202501WH 화이트",
+      "category": "청소·욕실",
+      "reason": "손으로 문지르지 않아도 욕실 때를 전동으로 닦아줘요.",
+      "coupangUrl": "https://link.coupang.com/a/jA9US2CjlY",
+      "thumbnailUrl": "https://i.ytimg.com/vi/mLzwK8GUxEg/hqdefault.jpg",
+      "youtubeUrl": "https://youtube.com/shorts/mLzwK8GUxEg"
+    },
+    {
+      "id": 4,
+      "name": "자동 센서 쓰레기통 17L+20L 흰색 2개 세트",
+      "category": "생활",
+      "reason": "손대지 않아도 뚜껑이 자동으로 열려요.",
+      "coupangUrl": "https://link.coupang.com/a/jBc8XGPMt2",
+      "thumbnailUrl": "https://i.ytimg.com/vi/4GfMwJHoKLc/hqdefault.jpg",
+      "youtubeUrl": "https://youtube.com/shorts/4GfMwJHoKLc"
+    },
+    {
+      "id": 5,
+      "name": "HORINE 무선 발열 슬리퍼 온열 방한 실내화 1켤레",
+      "category": "겨울·생활",
+      "reason": "선 없이 신을 수 있어 발이 시릴 때 따뜻해요.",
+      "coupangUrl": "https://link.coupang.com/a/jBIFzvbS7E",
+      "thumbnailUrl": "https://i.ytimg.com/vi/hVKx7Dq-eZ0/hqdefault.jpg",
+      "youtubeUrl": "https://www.youtube.com/shorts/hVKx7Dq-eZ0"
+    },
+    {
+      "id": 6,
+      "name": "홈플래닛 초음파 가습기 4L RD210 화이트",
+      "category": "가전",
+      "reason": "4L 대용량이라 물을 자주 채우지 않아도 돼요.",
+      "coupangUrl": "https://link.coupang.com/a/jEkET4nM7M",
+      "thumbnailUrl": "https://i.ytimg.com/vi/yUfo6jkRFOg/hqdefault.jpg",
+      "youtubeUrl": "https://youtube.com/shorts/yUfo6jkRFOg"
+    },
+    {
+      "id": 7,
+      "name": "HanilMedical 탄소열선 고급 전기요 HL-D205(25) 북극곰 M",
+      "category": "겨울·침구",
+      "reason": "깔고 켜면 금방 따뜻해지고 세탁도 가능해요.",
+      "coupangUrl": "https://link.coupang.com/a/jEXaaK4HsG",
+      "thumbnailUrl": "https://i.ytimg.com/vi/4vPKS7bu724/hqdefault.jpg",
+      "youtubeUrl": "https://youtube.com/shorts/4vPKS7bu724"
+    },
+    {
+      "id": 8,
+      "name": "LKOUY 보풀제거기 휴대용 충전식 6중날 대용량 세탁소용 화이트 YM06",
+      "category": "생활·의류관리",
+      "reason": "니트 보풀을 손으로 떼지 않고 밀어 없앨 수 있어요.",
+      "coupangUrl": "https://link.coupang.com/a/jFWqdB4gfI",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Qem2cTvL8QA/hqdefault.jpg",
+      "youtubeUrl": "https://www.youtube.com/shorts/Qem2cTvL8QA"
+    },
+    {
+      "id": 9,
+      "name": "소싱 제로 신발 건조기 DSHJ-S-1904 애쉬",
+      "category": "생활",
+      "reason": "젖은 신발 양쪽에 넣어두기만 하면 말려줘요.",
+      "coupangUrl": "https://link.coupang.com/a/jHy7nUACEC",
+      "thumbnailUrl": "https://i.ytimg.com/vi/M5NBc8eOf50/hqdefault.jpg",
+      "youtubeUrl": "https://youtube.com/shorts/M5NBc8eOf50"
+    },
+    {
+      "id": 10,
+      "name": "해피데이 포켓형 대용량 핫팩 150g 30개",
+      "category": "겨울·생활",
+      "reason": "한파 출근길에 주머니에 넣고 손을 녹이기 좋아요.",
+      "coupangUrl": "https://link.coupang.com/a/jBUjTtpjci",
+      "thumbnailUrl": "https://i.ytimg.com/vi/_v2_ylx-Kzc/hqdefault.jpg",
+      "youtubeUrl": "https://youtube.com/shorts/_v2_ylx-Kzc"
+    }
+  ]
+}
