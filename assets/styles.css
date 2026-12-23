@@ -462,6 +462,8 @@ img { max-width: 100%; }
   gap: 8px;
 }
 
+.card-actions.is-single { grid-template-columns: 1fr; }
+
 .btn {
   display: inline-flex;
   align-items: center;

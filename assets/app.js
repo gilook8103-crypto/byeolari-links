@@ -286,17 +286,22 @@
     coupang.appendChild(svg(ICONS.cart));
     coupang.appendChild(spanText('쿠팡에서 보기'));
 
-    var shorts = document.createElement('a');
-    shorts.className = 'btn btn-secondary';
-    shorts.href = isSafeUrl(p.youtubeUrl) ? p.youtubeUrl : '#';
-    shorts.target = '_blank';
-    shorts.rel = 'noopener noreferrer';
-    shorts.setAttribute('aria-label', p.id + '번 ' + p.name + ' 쇼츠 영상 보기 (새 창)');
-    shorts.appendChild(svg(ICONS.play));
-    shorts.appendChild(spanText('쇼츠 영상 보기'));
-
     actions.appendChild(coupang);
-    actions.appendChild(shorts);
+
+    // 쇼츠 영상 주소가 아직 없으면(빈 값) 버튼을 숨기고 쿠팡 버튼만 꽉 차게 표시한다
+    if (isSafeUrl(p.youtubeUrl)) {
+      var shorts = document.createElement('a');
+      shorts.className = 'btn btn-secondary';
+      shorts.href = p.youtubeUrl;
+      shorts.target = '_blank';
+      shorts.rel = 'noopener noreferrer';
+      shorts.setAttribute('aria-label', p.id + '번 ' + p.name + ' 쇼츠 영상 보기 (새 창)');
+      shorts.appendChild(svg(ICONS.play));
+      shorts.appendChild(spanText('쇼츠 영상 보기'));
+      actions.appendChild(shorts);
+    } else {
+      actions.classList.add('is-single');
+    }
 
     body.appendChild(h2);
     body.appendChild(reason);
@@ -474,7 +479,8 @@
       && typeof p.name === 'string' && p.name.trim() !== ''
       && typeof p.category === 'string' && p.category.trim() !== ''
       && typeof p.reason === 'string' && p.reason.trim() !== ''
-      && isSafeUrl(p.coupangUrl) && isSafeUrl(p.thumbnailUrl) && isSafeUrl(p.youtubeUrl);
+      && isSafeUrl(p.coupangUrl) && isSafeUrl(p.thumbnailUrl)
+      && (p.youtubeUrl == null || p.youtubeUrl === '' || isSafeUrl(p.youtubeUrl));
   }
 
   var isLoading = false;
@@ -500,7 +506,7 @@
             reason: String(p.reason).trim(),
             coupangUrl: p.coupangUrl,
             thumbnailUrl: p.thumbnailUrl,
-            youtubeUrl: p.youtubeUrl
+            youtubeUrl: isSafeUrl(p.youtubeUrl) ? p.youtubeUrl : ''
           };
         }).sort(function (a, b) { return a.id - b.id; });
         if (clean.length === 0) throw new Error('no products');
